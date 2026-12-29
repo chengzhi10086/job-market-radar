@@ -1,0 +1,46 @@
+name: 更新就业市场数据
+
+on:
+  schedule:
+    # 每天 01:20 UTC（北京时间 09:20）跑一次；月度数据一般在每月中旬发布
+    - cron: '20 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-job-market
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 采集数据
+        env:
+          # 可选：接入你自己的岗位级数据接口后，招聘需求层会自动点亮
+          JOB_SOURCE_URL: ${{ secrets.JOB_SOURCE_URL }}
+          LIST_PAGES: '45'
+          TARGET_PERIODS: '24'
+        run: node collector/collect.mjs
+
+      - name: 数据有变化才提交
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "本次没有新数据，跳过提交"
+          else
+            git commit -m "data: 自动更新 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
