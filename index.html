@@ -124,7 +124,7 @@
       <ol class="steps">
         <li><b>采集</b>：GitHub Actions 定时运行 <code>collector/collect.mjs</code>，抓取国家统计局「最新发布」列表与月度《国民经济运行情况》原文。</li>
         <li><b>抽取</b>：从正文里用规则抽取失业率、31 个大城市失业率、规上工业增加值、服务业生产指数、分行业增加值增速等，保留期次与原文链接。</li>
-        <li><b>落盘</b>：写入 <code>data/latest.json</code>，提交回仓库，页面每 5 分钟自动重新读取，实现「数据更新 → 页面自动刷新」。</li>
+        <li><b>落盘</b>：写入 <code>data/latest.json</code>，提交回仓库，页面每 1 分钟探测一次数据指纹，一旦发现新快照自动刷新，实现「新数据落地 → 页面自动更新」。</li>
         <li><b>边界</b>：招聘平台（BOSS直聘/智联/猎聘/51job）没有公开接口且有签名反爬，本项目不伪造岗位数据；接入自有代理或第三方 API 后才会点亮招聘需求层。</li>
       </ol>
       <p class="disclaimer">本页仅做公开数据的聚合与可视化，不构成任何投资、求职或经营决策建议。指标口径以国家统计局原稿为准。</p>
@@ -140,5 +140,6 @@
 
 <!-- 本地兜底数据：file:// 直接打开时 fetch 会被 CORS 拦截，app.js 会动态加载 data/latest.js 兜底渲染 -->
 <script src="assets/app.js"></script>
+<script src="assets/live.js"></script>
 </body>
 </html>

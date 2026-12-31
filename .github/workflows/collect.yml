@@ -2,8 +2,8 @@ name: 更新就业市场数据
 
 on:
   schedule:
-    # 每天 01:20 UTC（北京时间 09:20）跑一次；月度数据一般在每月中旬发布
-    - cron: '20 1 * * *'
+    # 每 20 分钟跑一次，统计局一发稿，页面最快 20 分钟内自动刷新
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 
 permissions:
