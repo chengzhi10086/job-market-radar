@@ -1,6 +1,6 @@
 /* 自动生成，供 file:// 本地直接打开时读取 */
 window.__RADAR__ = {
-  "generatedAt": "2026-12-30T02:13:00.502Z",
+  "generatedAt": "2026-12-31T02:11:52.952Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "title": "中国就业市场需求雷达",
@@ -637,19 +637,19 @@ window.__RADAR__ = {
       "url": "https://www.stats.gov.cn/sj/zxfb/",
       "status": "ok",
       "cadence": "工作日每日更新，月度数据每月中旬发布",
-      "notes": "本次索引到 540 篇发布稿",
-      "lastSuccessAt": "2026-12-30T02:11:08.763Z",
+      "notes": "本次索引到 555 篇发布稿",
+      "lastSuccessAt": "2026-12-31T02:10:14.654Z",
       "error": null
     },
     {
       "id": "nbs-macro",
       "name": "国家统计局 · 月度就业指标",
       "url": "https://www.stats.gov.cn/sj/zxfb/",
-      "status": "ok",
+      "status": "degraded",
       "cadence": "每月中旬发布上月数据",
-      "notes": "已解析 24 期月度数据",
-      "lastSuccessAt": "2026-12-30T02:11:08.763Z",
-      "error": null
+      "notes": "已解析 23 期月度数据，1 篇解析失败",
+      "lastSuccessAt": "2026-12-31T02:10:14.654Z",
+      "error": "2026-02: HTTP 404"
     },
     {
       "id": "jobs",
@@ -666,7 +666,7 @@ window.__RADAR__ = {
       "status": "ok",
       "cadence": "随发布稿更新",
       "notes": "长三角 3 条 / 就业相关 3 条",
-      "lastSuccessAt": "2026-12-30T02:13:00.501Z",
+      "lastSuccessAt": "2026-12-31T02:11:52.952Z",
       "error": null
     }
   ]
