@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:11:52.952Z",
+  "generatedAt": "2026-12-31T09:34:51.575Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "title": "中国就业市场需求雷达",
@@ -637,18 +637,18 @@
       "status": "ok",
       "cadence": "工作日每日更新，月度数据每月中旬发布",
       "notes": "本次索引到 555 篇发布稿",
-      "lastSuccessAt": "2026-12-31T02:10:14.654Z",
+      "lastSuccessAt": "2026-12-31T09:32:17.674Z",
       "error": null
     },
     {
       "id": "nbs-macro",
       "name": "国家统计局 · 月度就业指标",
       "url": "https://www.stats.gov.cn/sj/zxfb/",
-      "status": "degraded",
+      "status": "ok",
       "cadence": "每月中旬发布上月数据",
-      "notes": "已解析 23 期月度数据，1 篇解析失败",
-      "lastSuccessAt": "2026-12-31T02:10:14.654Z",
-      "error": "2026-02: HTTP 404"
+      "notes": "已解析 24 期月度数据",
+      "lastSuccessAt": "2026-12-31T09:32:17.674Z",
+      "error": null
     },
     {
       "id": "jobs",
@@ -665,7 +665,7 @@
       "status": "ok",
       "cadence": "随发布稿更新",
       "notes": "长三角 3 条 / 就业相关 3 条",
-      "lastSuccessAt": "2026-12-31T02:11:52.952Z",
+      "lastSuccessAt": "2026-12-31T09:34:51.575Z",
       "error": null
     }
   ]
