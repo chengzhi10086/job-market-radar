@@ -1,6 +1,6 @@
 /* 自动生成，供 file:// 本地直接打开时读取 */
 window.__RADAR__ = {
-  "generatedAt": "2027-01-01T23:13:21.553Z",
+  "generatedAt": "2027-01-01T23:53:28.887Z",
   "timezone": "Asia/Shanghai",
   "meta": {
     "title": "中国就业市场需求雷达",
@@ -638,7 +638,7 @@ window.__RADAR__ = {
       "status": "ok",
       "cadence": "工作日每日更新，月度数据每月中旬发布",
       "notes": "本次索引到 555 篇发布稿",
-      "lastSuccessAt": "2027-01-01T23:11:58.463Z",
+      "lastSuccessAt": "2027-01-01T23:52:14.232Z",
       "error": null
     },
     {
@@ -648,7 +648,7 @@ window.__RADAR__ = {
       "status": "ok",
       "cadence": "每月中旬发布上月数据",
       "notes": "已解析 24 期月度数据",
-      "lastSuccessAt": "2027-01-01T23:11:58.463Z",
+      "lastSuccessAt": "2027-01-01T23:52:14.232Z",
       "error": null
     },
     {
@@ -666,7 +666,7 @@ window.__RADAR__ = {
       "status": "ok",
       "cadence": "随发布稿更新",
       "notes": "长三角 3 条 / 就业相关 3 条",
-      "lastSuccessAt": "2027-01-01T23:13:21.553Z",
+      "lastSuccessAt": "2027-01-01T23:53:28.887Z",
       "error": null
     }
   ]
